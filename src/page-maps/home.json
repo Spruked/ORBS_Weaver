@@ -1,0 +1,1220 @@
+{
+  "schema_version": "1.1",
+  "site_world_version": "pages-2.0",
+  "authority": "orbs_vault_system",
+  "scope": "Public page inventory; not commercial approval or manufacturing evidence",
+  "page": {
+    "id": "home",
+    "source": "index.html",
+    "route": "/",
+    "title": "Your website, with an active guide",
+    "purpose": "An active website experience, explained through Orbot, the Website ORB.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Choose an appropriate destination",
+    "commercial_next_step": "Scope and owner approval before future checkout",
+    "source_sha256": "b7f28f9d027db3b602e4b10de47df6335aff6e242d7ee17a30f2692063847b01"
+  },
+  "spatial_policy": {
+    "minimum_diameter": 80,
+    "maximum_diameter": 200,
+    "clearance": 12,
+    "geometry": "Live DOM rectangles; never persisted screen coordinates",
+    "critical_targets": [
+      "hero-title"
+    ],
+    "reduced_motion": "No ambient travel; preserve ordinary navigation and target emphasis"
+  },
+  "presence_zones": [
+    {
+      "id": "hero",
+      "locator": "[data-orb-zone=\"hero\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    },
+    {
+      "id": "meet-orbot",
+      "locator": "[data-orb-zone=\"meet-orbot\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    },
+    {
+      "id": "explore",
+      "locator": "[data-orb-zone=\"explore\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    }
+  ],
+  "targets": [
+    {
+      "id": "skip-content",
+      "page_id": "home",
+      "route": "/",
+      "section": "landing",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Skip to content",
+      "concepts": [
+        "skip",
+        "content"
+      ],
+      "locator": "#skip-content",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-header",
+      "page_id": "home",
+      "route": "/",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Orient visitors and expose all primary landing destinations",
+      "semantic_description": "ORBS Weaver WEBSITES, WOVEN INTELLIGENTLY. The product The experience What you receive Questions Find your starting point ↗",
+      "concepts": [
+        "site",
+        "header"
+      ],
+      "locator": "#site-header",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brand-home",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver home",
+      "concepts": [
+        "brand",
+        "home"
+      ],
+      "locator": "#brand-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "primary-navigation",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-header",
+      "kind": "navigation_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "Primary navigation",
+      "concepts": [
+        "primary",
+        "navigation"
+      ],
+      "locator": "#primary-navigation",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-product",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The product",
+      "concepts": [
+        "nav",
+        "product"
+      ],
+      "locator": "#nav-product",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/product.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-experience",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The experience",
+      "concepts": [
+        "nav",
+        "experience"
+      ],
+      "locator": "#nav-experience",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/experience.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-package",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "What you receive",
+      "concepts": [
+        "nav",
+        "package"
+      ],
+      "locator": "#nav-package",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/what-you-receive.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-questions",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Questions",
+      "concepts": [
+        "nav",
+        "questions"
+      ],
+      "locator": "#nav-questions",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/questions.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "header-start",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Find your starting point ↗",
+      "concepts": [
+        "header",
+        "start"
+      ],
+      "locator": "#header-start",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/start.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "main",
+      "page_id": "home",
+      "route": "/",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "INTRODUCING THE WEBSITE ORB Your website. An active presence. Turn your website into an active participant in your customer's experience. Meet Orbot, the autonomous Website ORB. He moves through real content, draws attention to what matters, and guides visitors toward an informed next step. See Orbot guide ↗ Explore what you receive ↓ Local-first by design Built around your content Visitors stay in control MEET ORBOT / AUTONOMOUS BY DESIGN FROM PASSIVE PAGES TO ACTIVE EXPERIENCES SCROLL TO EXPLORE ↓ MEET YOUR WEBSITE GUIDE Meet Orbot. Your website guide. Orbot is designed to be an active prese",
+      "concepts": [
+        "main"
+      ],
+      "locator": "#main",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "top",
+      "page_id": "home",
+      "route": "/",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Explain the Website ORB and invite a first useful demonstration",
+      "semantic_description": "INTRODUCING THE WEBSITE ORB Your website. An active presence. Turn your website into an active participant in your customer's experience. Meet Orbot, the autonomous Website ORB. He moves through real content, draws attention to what matters, and guides visitors toward an informed next step. See Orbot guide ↗ Explore what you receive ↓ Local-first by design Built around your content Visitors stay in control MEET ORBOT / AUTONOMOUS BY DESIGN FROM PASSIVE PAGES TO ACTIVE EXPERIENCES SCROLL TO EXPLORE ↓",
+      "concepts": [
+        "top"
+      ],
+      "locator": "#top",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "hero-eyebrow",
+      "page_id": "home",
+      "route": "/",
+      "section": "top",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "INTRODUCING THE WEBSITE ORB",
+      "concepts": [
+        "hero",
+        "eyebrow"
+      ],
+      "locator": "#hero-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "hero-title",
+      "page_id": "home",
+      "route": "/",
+      "section": "top",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Your website. An active presence.",
+      "concepts": [
+        "hero",
+        "title"
+      ],
+      "locator": "#hero-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "hero-description",
+      "page_id": "home",
+      "route": "/",
+      "section": "top",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Turn your website into an active participant in your customer's experience.",
+      "concepts": [
+        "hero",
+        "description"
+      ],
+      "locator": "#hero-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "hero-product",
+      "page_id": "home",
+      "route": "/",
+      "section": "top",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Meet Orbot, the autonomous Website ORB. He moves through real content, draws attention to what matters, and guides visitors toward an informed next step.",
+      "concepts": [
+        "hero",
+        "product"
+      ],
+      "locator": "#hero-product",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "hero-guide",
+      "page_id": "home",
+      "route": "/",
+      "section": "top",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "See Orbot guide ↗",
+      "concepts": [
+        "hero",
+        "guide"
+      ],
+      "locator": "#hero-guide",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "guidance_destination": "demo-title",
+      "state_dependencies": []
+    },
+    {
+      "id": "hero-package",
+      "page_id": "home",
+      "route": "/",
+      "section": "top",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Explore what you receive ↓",
+      "concepts": [
+        "hero",
+        "package"
+      ],
+      "locator": "#hero-package",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/what-you-receive.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "hero-properties",
+      "page_id": "home",
+      "route": "/",
+      "section": "top",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Product foundations",
+      "concepts": [
+        "hero",
+        "properties"
+      ],
+      "locator": "#hero-properties",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "property-local",
+      "page_id": "home",
+      "route": "/",
+      "section": "top",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Local-first by design",
+      "concepts": [
+        "property",
+        "local"
+      ],
+      "locator": "#property-local",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "property-spatial",
+      "page_id": "home",
+      "route": "/",
+      "section": "top",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Built around your content",
+      "concepts": [
+        "property",
+        "spatial"
+      ],
+      "locator": "#property-spatial",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "property-control",
+      "page_id": "home",
+      "route": "/",
+      "section": "top",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Visitors stay in control",
+      "concepts": [
+        "property",
+        "control"
+      ],
+      "locator": "#property-control",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "hero-scroll",
+      "page_id": "home",
+      "route": "/",
+      "section": "top",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Discover the Website ORB",
+      "concepts": [
+        "hero",
+        "scroll"
+      ],
+      "locator": "#hero-scroll",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/product.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "meet-orbot",
+      "page_id": "home",
+      "route": "/",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Explain Orbot's intended assistance and temporary versus account-based memory boundaries",
+      "semantic_description": "MEET YOUR WEBSITE GUIDE Meet Orbot. Your website guide. Orbot is designed to be an active presence on your website. He observes how visitors navigate and interact with the site so he can recognize opportunities to help, answer questions, and guide them toward what they're looking for. For visitors Orbot uses temporary information during your visit to provide helpful, relevant assistance. That temporary context is cleared when your session ends. For account holders PLANNED ACCOUNT EXPERIENCE When you're signed in, Orbot can remember relevant information from previous visits, including your inte",
+      "concepts": [
+        "meet",
+        "orbot"
+      ],
+      "locator": "#meet-orbot",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "meet-orbot-eyebrow",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "MEET YOUR WEBSITE GUIDE",
+      "concepts": [
+        "meet",
+        "orbot",
+        "eyebrow"
+      ],
+      "locator": "#meet-orbot-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "meet-orbot-title",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Meet Orbot. Your website guide.",
+      "concepts": [
+        "meet",
+        "orbot",
+        "title"
+      ],
+      "locator": "#meet-orbot-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "meet-orbot-intro",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Orbot is designed to be an active presence on your website. He observes how visitors navigate and interact with the site so he can recognize opportunities to help, answer questions, and guide them toward what they're looking for.",
+      "concepts": [
+        "meet",
+        "orbot",
+        "intro"
+      ],
+      "locator": "#meet-orbot-intro",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "visitor-memory",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "content_group",
+      "purpose": "Explain temporary visitor context and session clearing",
+      "semantic_description": "For visitors Orbot uses temporary information during your visit to provide helpful, relevant assistance. That temporary context is cleared when your session ends.",
+      "concepts": [
+        "visitor",
+        "memory"
+      ],
+      "locator": "#visitor-memory",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "visitor-memory-title",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "For visitors",
+      "concepts": [
+        "visitor",
+        "memory",
+        "title"
+      ],
+      "locator": "#visitor-memory-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "visitor-memory-description",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Orbot uses temporary information during your visit to provide helpful, relevant assistance. That temporary context is cleared when your session ends.",
+      "concepts": [
+        "visitor",
+        "memory",
+        "description"
+      ],
+      "locator": "#visitor-memory-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "account-memory",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "content_group",
+      "purpose": "Describe planned signed-in memory without claiming accounts are implemented",
+      "semantic_description": "For account holders PLANNED ACCOUNT EXPERIENCE When you're signed in, Orbot can remember relevant information from previous visits, including your interests, questions, and preferences, to provide a more personalized experience when you return.",
+      "concepts": [
+        "account",
+        "memory"
+      ],
+      "locator": "#account-memory",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "account-memory-title",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "For account holders",
+      "concepts": [
+        "account",
+        "memory",
+        "title"
+      ],
+      "locator": "#account-memory-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "account-memory-state",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "PLANNED ACCOUNT EXPERIENCE",
+      "concepts": [
+        "account",
+        "memory",
+        "state"
+      ],
+      "locator": "#account-memory-state",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "account-memory-description",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "When you're signed in, Orbot can remember relevant information from previous visits, including your interests, questions, and preferences, to provide a more personalized experience when you return.",
+      "concepts": [
+        "account",
+        "memory",
+        "description"
+      ],
+      "locator": "#account-memory-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "usage-retention-description",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Ordinary website usage information may also be retained to improve services. Any such retention must be explained in the website's published privacy policy.",
+      "concepts": [
+        "usage",
+        "retention",
+        "description"
+      ],
+      "locator": "#usage-retention-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "memory-preview-scope",
+      "page_id": "home",
+      "route": "/",
+      "section": "meet-orbot",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "This landing preview: Orbot uses page geometry and temporary interaction state for on-page guidance. Sign-in, remembered interests and questions, cross-visit personalization, and usage analytics are not connected. This page does not add those retention features.",
+      "concepts": [
+        "memory",
+        "preview",
+        "scope"
+      ],
+      "locator": "#memory-preview-scope",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "explore-pages",
+      "page_id": "home",
+      "route": "/",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Connect the landing page to distinct product experience and customer-package pages",
+      "semantic_description": "FOLLOW THE INTELLIGENT THREAD A better way through your website. 01 / UNDERSTAND Meet the product What a Website ORB is, who it serves, and how it comes together. ↗ 02 / EXPERIENCE Let Orbot guide you Choose a real destination and experience pointer and ping in context. ↗ 03 / EVALUATE Explore your package Review the presence, site intelligence, map, and verification a customer receives. ↗ Find your starting point ↗",
+      "concepts": [
+        "explore",
+        "pages"
+      ],
+      "locator": "#explore-pages",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "explore-pages-eyebrow",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "FOLLOW THE INTELLIGENT THREAD",
+      "concepts": [
+        "explore",
+        "pages",
+        "eyebrow"
+      ],
+      "locator": "#explore-pages-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "explore-pages-title",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "A better way through your website.",
+      "concepts": [
+        "explore",
+        "pages",
+        "title"
+      ],
+      "locator": "#explore-pages-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "home-product-link",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "01 / UNDERSTAND Meet the product What a Website ORB is, who it serves, and how it comes together. ↗",
+      "concepts": [
+        "home",
+        "product",
+        "link"
+      ],
+      "locator": "#home-product-link",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/product.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "home-product-title",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Meet the product",
+      "concepts": [
+        "home",
+        "product",
+        "title"
+      ],
+      "locator": "#home-product-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "home-product-description",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "What a Website ORB is, who it serves, and how it comes together.",
+      "concepts": [
+        "home",
+        "product",
+        "description"
+      ],
+      "locator": "#home-product-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "home-experience-link",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "02 / EXPERIENCE Let Orbot guide you Choose a real destination and experience pointer and ping in context. ↗",
+      "concepts": [
+        "home",
+        "experience",
+        "link"
+      ],
+      "locator": "#home-experience-link",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/experience.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "home-experience-title",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Let Orbot guide you",
+      "concepts": [
+        "home",
+        "experience",
+        "title"
+      ],
+      "locator": "#home-experience-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "home-experience-description",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Choose a real destination and experience pointer and ping in context.",
+      "concepts": [
+        "home",
+        "experience",
+        "description"
+      ],
+      "locator": "#home-experience-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "home-package-link",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "03 / EVALUATE Explore your package Review the presence, site intelligence, map, and verification a customer receives. ↗",
+      "concepts": [
+        "home",
+        "package",
+        "link"
+      ],
+      "locator": "#home-package-link",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/what-you-receive.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "home-package-title",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Explore your package",
+      "concepts": [
+        "home",
+        "package",
+        "title"
+      ],
+      "locator": "#home-package-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "home-package-description",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Review the presence, site intelligence, map, and verification a customer receives.",
+      "concepts": [
+        "home",
+        "package",
+        "description"
+      ],
+      "locator": "#home-package-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "home-start-link",
+      "page_id": "home",
+      "route": "/",
+      "section": "explore-pages",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Find your starting point ↗",
+      "concepts": [
+        "home",
+        "start",
+        "link"
+      ],
+      "locator": "#home-start-link",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/start.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "guidance-status",
+      "page_id": "home",
+      "route": "/",
+      "section": "landing",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Choose a mapped destination to begin.",
+      "concepts": [
+        "guidance",
+        "status"
+      ],
+      "locator": "#guidance-status",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-footer",
+      "page_id": "home",
+      "route": "/",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Provide the mandatory signature and accessible presence controls",
+      "semantic_description": "ORBS Weaver Hide Orbot Reduce movement Back to top ↑ Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "site",
+        "footer"
+      ],
+      "locator": "#site-footer",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-home",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver",
+      "concepts": [
+        "footer",
+        "home"
+      ],
+      "locator": "#footer-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-visibility",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Hide Orbot",
+      "concepts": [
+        "orb",
+        "visibility"
+      ],
+      "locator": "#orb-visibility",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-motion",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Reduce movement",
+      "concepts": [
+        "orb",
+        "motion"
+      ],
+      "locator": "#orb-motion",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-top",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Back to top ↑",
+      "concepts": [
+        "footer",
+        "top"
+      ],
+      "locator": "#footer-top",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "signature",
+      "page_id": "home",
+      "route": "/",
+      "section": "site-footer",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "signature"
+      ],
+      "locator": "#signature",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-body",
+      "page_id": "home",
+      "route": "/",
+      "section": "landing",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Orbot. Approved voice is not connected in this landing-page preview.",
+      "concepts": [
+        "orb",
+        "body"
+      ],
+      "locator": "#orb-body",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    }
+  ]
+}

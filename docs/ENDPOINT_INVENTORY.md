@@ -157,7 +157,12 @@ Base: `http://127.0.0.1:16523`. Source: [desktop_host.rs](../Orbot/desktop/src-t
 
 | Application | Method / route | Status |
 | --- | --- | --- |
-| Landing preview, 4173 | GET `/` | Static landing page |
+| Landing preview, 4173 | GET `/` | Home / landing document |
+| Landing preview, 4173 | GET `/product.html` | Product, audience, and process document |
+| Landing preview, 4173 | GET `/experience.html` | Guidance demonstration document |
+| Landing preview, 4173 | GET `/what-you-receive.html` | Customer-package document |
+| Landing preview, 4173 | GET `/questions.html` | Product questions document |
+| Landing preview, 4173 | GET `/start.html` | Local starting-brief document |
 | Landing preview, 4173 | HEAD/GET `/<filesystem path>` | Static server serves files beneath workspace root; not an API allowlist |
 | Orbot web, 8080/8081 | GET `/` | TanStack page route |
 | Orbot dev, 8080 | GET `/__app-env` | Implemented dev middleware |
@@ -168,7 +173,7 @@ Base: `http://127.0.0.1:16523`. Source: [desktop_host.rs](../Orbot/desktop/src-t
 | TPC dashboard, 5173 | GET `/` | React dashboard |
 | TPC dashboard, 5173 | `/api/<path>` | Vite strips /api and proxies to localhost:8003/<path>; applies to both TPC copies |
 
-Landing fragment destinations: `/#top`, `/#architecture`, `/#demonstration`, `/#principles`. These are sections on one page, not independent server endpoints.
+Primary website navigation now uses the six independent document URLs above. Local skip links and target-specific guidance fragments do not replace those page URLs. Each document has its own page identity and source-hashed semantic/spatial map.
 
 ## External API calls
 

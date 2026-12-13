@@ -1,0 +1,733 @@
+{
+  "schema_version": "1.1",
+  "site_world_version": "pages-2.0",
+  "authority": "orbs_vault_system",
+  "scope": "Public page inventory; not commercial approval or manufacturing evidence",
+  "page": {
+    "id": "experience",
+    "source": "experience.html",
+    "route": "/experience.html",
+    "title": "Experience Orbot",
+    "purpose": "Try live pointer and ping guidance through real website destinations.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Reach and verify an actual page destination",
+    "commercial_next_step": "Scope and owner approval before future checkout",
+    "source_sha256": "31f0e3591d9f9ccff57205384e0ceabbbd50ff20d7101af2c709ccff94dbca6c"
+  },
+  "spatial_policy": {
+    "minimum_diameter": 80,
+    "maximum_diameter": 200,
+    "clearance": 12,
+    "geometry": "Live DOM rectangles; never persisted screen coordinates",
+    "critical_targets": [
+      "demo-title",
+      "experience-page-title"
+    ],
+    "reduced_motion": "No ambient travel; preserve ordinary navigation and target emphasis"
+  },
+  "presence_zones": [
+    {
+      "id": "hero",
+      "locator": "[data-orb-zone=\"hero\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    },
+    {
+      "id": "experience",
+      "locator": "[data-orb-zone=\"experience\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    }
+  ],
+  "targets": [
+    {
+      "id": "skip-content",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "landing",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Skip to content",
+      "concepts": [
+        "skip",
+        "content"
+      ],
+      "locator": "#skip-content",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-header",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Orient visitors and expose all primary landing destinations",
+      "semantic_description": "ORBS Weaver WEBSITES, WOVEN INTELLIGENTLY. The product The experience What you receive Questions Find your starting point ↗",
+      "concepts": [
+        "site",
+        "header"
+      ],
+      "locator": "#site-header",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brand-home",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver home",
+      "concepts": [
+        "brand",
+        "home"
+      ],
+      "locator": "#brand-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "primary-navigation",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-header",
+      "kind": "navigation_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "Primary navigation",
+      "concepts": [
+        "primary",
+        "navigation"
+      ],
+      "locator": "#primary-navigation",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-product",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The product",
+      "concepts": [
+        "nav",
+        "product"
+      ],
+      "locator": "#nav-product",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/product.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-experience",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The experience",
+      "concepts": [
+        "nav",
+        "experience"
+      ],
+      "locator": "#nav-experience",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/experience.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-package",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "What you receive",
+      "concepts": [
+        "nav",
+        "package"
+      ],
+      "locator": "#nav-package",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/what-you-receive.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-questions",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Questions",
+      "concepts": [
+        "nav",
+        "questions"
+      ],
+      "locator": "#nav-questions",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/questions.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "header-start",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Find your starting point ↗",
+      "concepts": [
+        "header",
+        "start"
+      ],
+      "locator": "#header-start",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/start.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "main",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "ORBS WEAVER / EXPERIENCE Experience Orbot Try live pointer and ping guidance through real website destinations. ← Back to home 02 / TRY THE EXPERIENCE A small demonstration. A real destination. Choose what you want to discover. Orbot will locate it, guide you there, and ping the destination. This page demonstrates movement and on-page guidance. Voice, purchasing, and installation are separate construction stages. WHERE WOULD YOU LIKE TO GO? FIND YOUR FIT Is this for my business? ↗ EXPLORE THE PACKAGE What would I receive? ↗ UNDERSTAND THE PROCESS How does it come together? ↗ Choose a destinati",
+      "concepts": [
+        "main"
+      ],
+      "locator": "#main",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "page-experience-intro",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Orient the visitor to the experience page",
+      "semantic_description": "ORBS WEAVER / EXPERIENCE Experience Orbot Try live pointer and ping guidance through real website destinations. ← Back to home",
+      "concepts": [
+        "page",
+        "experience",
+        "intro"
+      ],
+      "locator": "#page-experience-intro",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "experience-page-eyebrow",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "page-experience-intro",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "ORBS WEAVER / EXPERIENCE",
+      "concepts": [
+        "experience",
+        "page",
+        "eyebrow"
+      ],
+      "locator": "#experience-page-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "experience-page-title",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "page-experience-intro",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Experience Orbot",
+      "concepts": [
+        "experience",
+        "page",
+        "title"
+      ],
+      "locator": "#experience-page-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "experience-page-description",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "page-experience-intro",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Try live pointer and ping guidance through real website destinations.",
+      "concepts": [
+        "experience",
+        "page",
+        "description"
+      ],
+      "locator": "#experience-page-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "experience-back-home",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "page-experience-intro",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "← Back to home",
+      "concepts": [
+        "experience",
+        "back",
+        "home"
+      ],
+      "locator": "#experience-back-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "experience",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Demonstrate live pointer guidance to real landing destinations",
+      "semantic_description": "02 / TRY THE EXPERIENCE A small demonstration. A real destination. Choose what you want to discover. Orbot will locate it, guide you there, and ping the destination. This page demonstrates movement and on-page guidance. Voice, purchasing, and installation are separate construction stages. WHERE WOULD YOU LIKE TO GO? FIND YOUR FIT Is this for my business? ↗ EXPLORE THE PACKAGE What would I receive? ↗ UNDERSTAND THE PROCESS How does it come together? ↗ Choose a destination to begin.",
+      "concepts": [
+        "experience"
+      ],
+      "locator": "#experience",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "demo-eyebrow",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "experience",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "02 / TRY THE EXPERIENCE",
+      "concepts": [
+        "demo",
+        "eyebrow"
+      ],
+      "locator": "#demo-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "demo-title",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "experience",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "A small demonstration. A real destination.",
+      "concepts": [
+        "demo",
+        "title"
+      ],
+      "locator": "#demo-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "demo-description",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "experience",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Choose what you want to discover. Orbot will locate it, guide you there, and ping the destination.",
+      "concepts": [
+        "demo",
+        "description"
+      ],
+      "locator": "#demo-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "demo-boundary",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "experience",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "This page demonstrates movement and on-page guidance. Voice, purchasing, and installation are separate construction stages.",
+      "concepts": [
+        "demo",
+        "boundary"
+      ],
+      "locator": "#demo-boundary",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "demo-paths",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "experience",
+      "kind": "content",
+      "purpose": "Offer three visitor-controlled guidance journeys",
+      "semantic_description": "WHERE WOULD YOU LIKE TO GO? FIND YOUR FIT Is this for my business? ↗ EXPLORE THE PACKAGE What would I receive? ↗ UNDERSTAND THE PROCESS How does it come together? ↗ Choose a destination to begin.",
+      "concepts": [
+        "demo",
+        "paths"
+      ],
+      "locator": "#demo-paths",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "demo-prompt",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "experience",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "WHERE WOULD YOU LIKE TO GO?",
+      "concepts": [
+        "demo",
+        "prompt"
+      ],
+      "locator": "#demo-prompt",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "demo-fit",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "experience",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "FIND YOUR FIT Is this for my business? ↗",
+      "concepts": [
+        "demo",
+        "fit"
+      ],
+      "locator": "#demo-fit",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "guidance_destination": "audience-title",
+      "state_dependencies": []
+    },
+    {
+      "id": "demo-package",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "experience",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "EXPLORE THE PACKAGE What would I receive? ↗",
+      "concepts": [
+        "demo",
+        "package"
+      ],
+      "locator": "#demo-package",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "guidance_destination": "deliverables-title",
+      "state_dependencies": []
+    },
+    {
+      "id": "demo-process",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "experience",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "UNDERSTAND THE PROCESS How does it come together? ↗",
+      "concepts": [
+        "demo",
+        "process"
+      ],
+      "locator": "#demo-process",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "guidance_destination": "process-title",
+      "state_dependencies": []
+    },
+    {
+      "id": "guidance-status",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "experience",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Choose a destination to begin.",
+      "concepts": [
+        "guidance",
+        "status"
+      ],
+      "locator": "#guidance-status",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-footer",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Provide the mandatory signature and accessible presence controls",
+      "semantic_description": "ORBS Weaver Hide Orbot Reduce movement Back to top ↑ Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "site",
+        "footer"
+      ],
+      "locator": "#site-footer",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-home",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver",
+      "concepts": [
+        "footer",
+        "home"
+      ],
+      "locator": "#footer-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-visibility",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Hide Orbot",
+      "concepts": [
+        "orb",
+        "visibility"
+      ],
+      "locator": "#orb-visibility",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-motion",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Reduce movement",
+      "concepts": [
+        "orb",
+        "motion"
+      ],
+      "locator": "#orb-motion",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-top",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Back to top ↑",
+      "concepts": [
+        "footer",
+        "top"
+      ],
+      "locator": "#footer-top",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "signature",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "site-footer",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "signature"
+      ],
+      "locator": "#signature",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-body",
+      "page_id": "experience",
+      "route": "/experience.html",
+      "section": "landing",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Orbot. Approved voice is not connected in this landing-page preview.",
+      "concepts": [
+        "orb",
+        "body"
+      ],
+      "locator": "#orb-body",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    }
+  ]
+}

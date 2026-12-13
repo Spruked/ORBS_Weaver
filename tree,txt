@@ -1,0 +1,174 @@
+
+nothing to commit, working tree clean
+PS C:\Users\bryan\Desktop\ORBS_Weaver> tree
+Folder PATH listing
+Volume serial number is 0E67-CA22
+C:.
+├───AIMS
+│   ├───.github
+│   │   └───workflows
+│   ├───memory_core
+│   │   └───skg
+│   └───tests
+├───assets
+├───Correspondence_Engine_skg_v1
+│   ├───correspondence_engine
+│   │   ├───Epistemic_Gravity_Field
+│   │   └───skg
+│   ├───divergence_rkg
+│   ├───doctrine
+│   ├───runtime
+│   └───tests
+├───docs
+├───Orbot
+│   ├───Correspondence_Engine_skg_v1
+│   │   ├───correspondence_engine
+│   │   │   ├───Epistemic_Gravity_Field
+│   │   │   └───skg
+│   │   ├───divergence_rkg
+│   │   ├───doctrine
+│   │   ├───runtime
+│   │   └───tests
+│   ├───desktop
+│   │   ├───public
+│   │   │   └───orb
+│   │   ├───src
+│   │   │   └───assets
+│   │   ├───src-tauri
+│   │   │   ├───capabilities
+│   │   │   ├───icons
+│   │   │   │   ├───android
+│   │   │   │   │   ├───mipmap-anydpi-v26
+│   │   │   │   │   ├───mipmap-hdpi
+│   │   │   │   │   ├───mipmap-mdpi
+│   │   │   │   │   ├───mipmap-xhdpi
+│   │   │   │   │   ├───mipmap-xxhdpi
+│   │   │   │   │   ├───mipmap-xxxhdpi
+│   │   │   │   │   └───values
+│   │   │   │   └───ios
+│   │   │   └───src
+│   │   │       └───desktop_host
+│   │   └───tests
+│   ├───docs
+│   ├───inculcation
+│   │   └───references
+│   ├───migrations
+│   │   └───auth
+│   ├───Orbot_Vault-Logic-System
+│   │   ├───AIMS
+│   │   │   ├───memory_core
+│   │   │   │   └───skg
+│   │   │   └───tests
+│   │   ├───config
+│   │   │   └───environments
+│   │   ├───docs
+│   │   ├───engine
+│   │   │   └───integration_hooks
+│   │   ├───examples
+│   │   ├───glyphs
+│   │   │   └───_template
+│   │   ├───interfaces
+│   │   │   ├───api
+│   │   │   └───cli
+│   │   ├───memory
+│   │   │   ├───domains
+│   │   │   └───_template
+│   │   ├───scripts
+│   │   ├───telemetry
+│   │   │   ├───dashboard
+│   │   │   └───traces
+│   │   ├───tests
+│   │   │   ├───integration
+│   │   │   └───unit
+│   │   └───vaults
+│   │       └───_template
+│   │           └───rules
+│   ├───public
+│   │   └───ral_core
+│   ├───runtime
+│   │   ├───cognition_governance
+│   │   │   └───ral_core
+│   │   │       ├───ral_core
+│   │   │       └───tests
+│   │   ├───communication
+│   │   │   └───tests
+│   │   ├───motion
+│   │   │   └───ral_ros_bridge
+│   │   │       ├───nats
+│   │   │       ├───ral_ros_bridge
+│   │   │       ├───schemas
+│   │   │       └───tests
+│   │   ├───shared
+│   │   └───tests
+│   ├───screenshots
+│   ├───scripts
+│   ├───src
+│   │   ├───lib
+│   │   │   ├───auth
+│   │   │   └───multiplayer
+│   │   └───routes
+│   └───Triple_Predicate_Cubed
+│       ├───api
+│       ├───cochlear_processor_3.0
+│       ├───core
+│       ├───drift
+│       ├───Epistemic_Gravity_Field
+│       ├───examples
+│       ├───philosophers
+│       ├───tests
+│       ├───tools
+│       │   └───visualization
+│       ├───ui
+│       │   ├───public
+│       │   └───src
+│       │       └───assets
+│       └───vaults
+├───orbs_vault_system
+│   ├───config
+│   │   └───environments
+│   ├───docs
+│   ├───engine
+│   │   └───integration_hooks
+│   ├───examples
+│   ├───glyphs
+│   │   └───_template
+│   ├───interfaces
+│   │   ├───api
+│   │   └───cli
+│   ├───memory
+│   │   ├───domains
+│   │   └───_template
+│   ├───scripts
+│   ├───site_worlds
+│   │   └───orbs-weaver
+│   ├───telemetry
+│   │   ├───dashboard
+│   │   └───traces
+│   ├───tests
+│   │   ├───integration
+│   │   └───unit
+│   └───vaults
+│       └───_template
+│           └───rules
+├───orb_pointer_human_escalate
+├───scripts
+├───src
+└───Triple_Predicate_Cubed
+    ├───.github
+    │   └───workflows
+    ├───api
+    ├───cochlear_processor_3.0
+    ├───core
+    ├───drift
+    ├───Epistemic_Gravity_Field
+    ├───examples
+    ├───philosophers
+    ├───tests
+    ├───tools
+    │   └───visualization
+    ├───ui
+    │   ├───public
+    │   └───src
+    │       └───assets
+    └───vaults
+PS C:\Users\bryan\Desktop\ORBS_Weaver> 

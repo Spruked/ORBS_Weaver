@@ -1,0 +1,1555 @@
+{
+  "version": "pages-2.0",
+  "pages": [
+    {
+      "id": "home",
+      "source": "index.html",
+      "route": "/",
+      "title": "Your website, with an active guide",
+      "purpose": "An active website experience, explained through Orbot, the Website ORB.",
+      "objective": "Help the visitor understand this page and reach a relevant verified next step",
+      "intended_outcome": "Choose an appropriate destination"
+    },
+    {
+      "id": "product",
+      "source": "product.html",
+      "route": "/product.html",
+      "title": "The Website ORB product",
+      "purpose": "Understand Orb Weaver, Web Weaver, Orbot, and the businesses they serve.",
+      "objective": "Help the visitor understand this page and reach a relevant verified next step",
+      "intended_outcome": "Identify a relevant use case"
+    },
+    {
+      "id": "experience",
+      "source": "experience.html",
+      "route": "/experience.html",
+      "title": "Experience Orbot",
+      "purpose": "Try live pointer and ping guidance through real website destinations.",
+      "objective": "Help the visitor understand this page and reach a relevant verified next step",
+      "intended_outcome": "Reach and verify an actual page destination"
+    },
+    {
+      "id": "deliverables",
+      "source": "what-you-receive.html",
+      "route": "/what-you-receive.html",
+      "title": "What you receive",
+      "purpose": "Explore the customer-specific Website ORB package and its acceptance boundaries.",
+      "objective": "Help the visitor understand this page and reach a relevant verified next step",
+      "intended_outcome": "Understand the proposed customer package"
+    },
+    {
+      "id": "questions",
+      "source": "questions.html",
+      "route": "/questions.html",
+      "title": "Questions about your Website ORB",
+      "purpose": "Get clear answers about Orbot, visitor control, knowledge, privacy, and availability.",
+      "objective": "Help the visitor understand this page and reach a relevant verified next step",
+      "intended_outcome": "Reveal an answer to a specific product question"
+    },
+    {
+      "id": "start",
+      "source": "start.html",
+      "route": "/start.html",
+      "title": "Find your starting point",
+      "purpose": "Prepare a local planning brief for your Website ORB experience.",
+      "objective": "Help the visitor understand this page and reach a relevant verified next step",
+      "intended_outcome": "Prepare a local starting brief"
+    }
+  ],
+  "targets": {
+    "skip-content": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "site-header": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "brand-home": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "primary-navigation": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "nav-product": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "nav-experience": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "nav-package": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "nav-questions": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "header-start": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "main": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "top": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "hero-eyebrow": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "hero-title": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "hero-description": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "hero-product": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "hero-guide": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "hero-package": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "hero-properties": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "property-local": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "property-spatial": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "property-control": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "hero-scroll": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "meet-orbot": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "meet-orbot-eyebrow": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "meet-orbot-title": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "meet-orbot-intro": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "visitor-memory": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "visitor-memory-title": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "visitor-memory-description": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "account-memory": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "account-memory-title": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "account-memory-state": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "account-memory-description": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "usage-retention-description": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "memory-preview-scope": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "explore-pages": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "explore-pages-eyebrow": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "explore-pages-title": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "home-product-link": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "home-product-title": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "home-product-description": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "home-experience-link": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "home-experience-title": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "home-experience-description": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "home-package-link": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "home-package-title": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "home-package-description": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "home-start-link": [
+      {
+        "page_id": "home",
+        "route": "/"
+      }
+    ],
+    "guidance-status": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "site-footer": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "footer-home": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "orb-visibility": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "orb-motion": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "footer-top": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "signature": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "orb-body": [
+      {
+        "page_id": "home",
+        "route": "/"
+      },
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      },
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      },
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      },
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      },
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "page-product-intro": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "product-page-eyebrow": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "product-page-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "product-page-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "product-back-home": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "product": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "product-eyebrow": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "product-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "product-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "product-detail": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "identity-orb-weaver": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "identity-orb-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "identity-orb-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "identity-web-weaver": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "identity-web-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "identity-web-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "identity-orbot": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "identity-orbot-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "identity-orbot-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "capability-map": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "map-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "map-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "capability-ping": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "ping-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "ping-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "capability-guide": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "guide-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "guide-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "audience": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "audience-eyebrow": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "audience-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "audience-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "audience-services": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "services-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "services-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "services-path": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "audience-commerce": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "commerce-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "commerce-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "commerce-path": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "audience-knowledge": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "knowledge-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "knowledge-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "knowledge-path": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "process": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "process-eyebrow": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "process-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "process-steps": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "step-understand": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "discover-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "discover-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "step-connect": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "connect-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "connect-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "step-prove": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "prove-title": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "prove-description": [
+      {
+        "page_id": "product",
+        "route": "/product.html"
+      }
+    ],
+    "page-experience-intro": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "experience-page-eyebrow": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "experience-page-title": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "experience-page-description": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "experience-back-home": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "experience": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "demo-eyebrow": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "demo-title": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "demo-description": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "demo-boundary": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "demo-paths": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "demo-prompt": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "demo-fit": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "demo-package": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "demo-process": [
+      {
+        "page_id": "experience",
+        "route": "/experience.html"
+      }
+    ],
+    "page-deliverables-intro": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "deliverables-page-eyebrow": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "deliverables-page-title": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "deliverables-page-description": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "deliverables-back-home": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "deliverables": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "deliverables-eyebrow": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "deliverables-title": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "deliverables-intro": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "package-start": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "package-list": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "package-presence": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "presence-title": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "presence-description": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "package-intelligence": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "intelligence-title": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "intelligence-description": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "package-targets": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "targets-title": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "targets-description": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "package-verification": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "verification-title": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "verification-description": [
+      {
+        "page_id": "deliverables",
+        "route": "/what-you-receive.html"
+      }
+    ],
+    "page-questions-intro": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "questions-page-eyebrow": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "questions-page-title": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "questions-page-description": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "questions-back-home": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "questions": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "questions-eyebrow": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "questions-title": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-identity": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-identity-question": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-identity-answer": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-website": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-website-question": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-website-answer": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-truth": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-truth-question": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-truth-answer": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-purchase": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-purchase-question": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "faq-purchase-answer": [
+      {
+        "page_id": "questions",
+        "route": "/questions.html"
+      }
+    ],
+    "page-start-intro": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "start-page-eyebrow": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "start-page-title": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "start-page-description": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "start-back-home": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "start": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "start-eyebrow": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "start-title": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "start-description": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "brief-form": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "brief-label": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "site-type": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "brief-create": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "brief-privacy": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "brief-result": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "brief-result-title": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "brief-recommendation": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ],
+    "brief-download": [
+      {
+        "page_id": "start",
+        "route": "/start.html"
+      }
+    ]
+  }
+}

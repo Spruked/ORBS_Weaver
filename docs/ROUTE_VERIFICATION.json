@@ -1,0 +1,102 @@
+{
+  "scope": "Local HTTP and static crawl verification; not visual browser or full Orb Weaver manufacturing acceptance",
+  "base_url": "http://127.0.0.1:4173",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "page_id": "home",
+      "title": "Your website, with an active guide \u2014 ORBS Weaver",
+      "discoverable_page_links": [
+        "/",
+        "/experience.html",
+        "/product.html",
+        "/questions.html",
+        "/start.html",
+        "/what-you-receive.html"
+      ],
+      "javascript_executed": false
+    },
+    {
+      "route": "/product.html",
+      "status": 200,
+      "page_id": "product",
+      "title": "The Website ORB product \u2014 ORBS Weaver",
+      "discoverable_page_links": [
+        "/",
+        "/experience.html",
+        "/product.html",
+        "/questions.html",
+        "/start.html",
+        "/what-you-receive.html"
+      ],
+      "javascript_executed": false
+    },
+    {
+      "route": "/experience.html",
+      "status": 200,
+      "page_id": "experience",
+      "title": "Experience Orbot \u2014 ORBS Weaver",
+      "discoverable_page_links": [
+        "/",
+        "/experience.html",
+        "/product.html",
+        "/questions.html",
+        "/start.html",
+        "/what-you-receive.html"
+      ],
+      "javascript_executed": false
+    },
+    {
+      "route": "/what-you-receive.html",
+      "status": 200,
+      "page_id": "deliverables",
+      "title": "What you receive \u2014 ORBS Weaver",
+      "discoverable_page_links": [
+        "/",
+        "/experience.html",
+        "/product.html",
+        "/questions.html",
+        "/start.html",
+        "/what-you-receive.html"
+      ],
+      "javascript_executed": false
+    },
+    {
+      "route": "/questions.html",
+      "status": 200,
+      "page_id": "questions",
+      "title": "Questions about your Website ORB \u2014 ORBS Weaver",
+      "discoverable_page_links": [
+        "/",
+        "/experience.html",
+        "/product.html",
+        "/questions.html",
+        "/start.html",
+        "/what-you-receive.html"
+      ],
+      "javascript_executed": false
+    },
+    {
+      "route": "/start.html",
+      "status": 200,
+      "page_id": "start",
+      "title": "Find your starting point \u2014 ORBS Weaver",
+      "discoverable_page_links": [
+        "/",
+        "/experience.html",
+        "/product.html",
+        "/questions.html",
+        "/start.html",
+        "/what-you-receive.html"
+      ],
+      "javascript_executed": false
+    }
+  ],
+  "direct_load_and_independent_reload": "passed_for_all_pages",
+  "javascript_required_for_discovery": false,
+  "mapped_targets": 279,
+  "page_map_ownership": "passed",
+  "cross_page_guidance_definitions": "passed",
+  "live_spatial_behavior": "browser_verification_pending"
+}

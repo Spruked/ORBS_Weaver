@@ -1,0 +1,889 @@
+{
+  "schema_version": "1.1",
+  "site_world_version": "pages-2.0",
+  "authority": "orbs_vault_system",
+  "scope": "Public page inventory; not commercial approval or manufacturing evidence",
+  "page": {
+    "id": "deliverables",
+    "source": "what-you-receive.html",
+    "route": "/what-you-receive.html",
+    "title": "What you receive",
+    "purpose": "Explore the customer-specific Website ORB package and its acceptance boundaries.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Understand the proposed customer package",
+    "commercial_next_step": "Scope and owner approval before future checkout",
+    "source_sha256": "3dd25cc63268390cc1657df0c2975170c57c0a9eaf0650ad28fa2abcc22e5201"
+  },
+  "spatial_policy": {
+    "minimum_diameter": 80,
+    "maximum_diameter": 200,
+    "clearance": 12,
+    "geometry": "Live DOM rectangles; never persisted screen coordinates",
+    "critical_targets": [
+      "deliverables-title",
+      "deliverables-page-title"
+    ],
+    "reduced_motion": "No ambient travel; preserve ordinary navigation and target emphasis"
+  },
+  "presence_zones": [
+    {
+      "id": "hero",
+      "locator": "[data-orb-zone=\"hero\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    },
+    {
+      "id": "deliverables",
+      "locator": "[data-orb-zone=\"deliverables\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    }
+  ],
+  "targets": [
+    {
+      "id": "skip-content",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "landing",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Skip to content",
+      "concepts": [
+        "skip",
+        "content"
+      ],
+      "locator": "#skip-content",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-header",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Orient visitors and expose all primary landing destinations",
+      "semantic_description": "ORBS Weaver WEBSITES, WOVEN INTELLIGENTLY. The product The experience What you receive Questions Find your starting point ↗",
+      "concepts": [
+        "site",
+        "header"
+      ],
+      "locator": "#site-header",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brand-home",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver home",
+      "concepts": [
+        "brand",
+        "home"
+      ],
+      "locator": "#brand-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "primary-navigation",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-header",
+      "kind": "navigation_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "Primary navigation",
+      "concepts": [
+        "primary",
+        "navigation"
+      ],
+      "locator": "#primary-navigation",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-product",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The product",
+      "concepts": [
+        "nav",
+        "product"
+      ],
+      "locator": "#nav-product",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/product.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-experience",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The experience",
+      "concepts": [
+        "nav",
+        "experience"
+      ],
+      "locator": "#nav-experience",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/experience.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-package",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "What you receive",
+      "concepts": [
+        "nav",
+        "package"
+      ],
+      "locator": "#nav-package",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/what-you-receive.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-questions",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Questions",
+      "concepts": [
+        "nav",
+        "questions"
+      ],
+      "locator": "#nav-questions",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/questions.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "header-start",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Find your starting point ↗",
+      "concepts": [
+        "header",
+        "start"
+      ],
+      "locator": "#header-start",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/start.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "main",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "ORBS WEAVER / DELIVERABLES What you receive Explore the customer-specific Website ORB package and its acceptance boundaries. ← Back to home 04 / THE CUSTOMER PACKAGE Your website's knowledge. Your own Website ORB. The customer package brings the presence, site intelligence, and guidance map together. Your site's scope and approved information define the build. Define your starting point ↗ 01 An autonomous website presence Orbot's body, movement, and responsive sizing, designed to work with your page layout. 02 A customer-specific knowledge package Your approved products, services, policies, an",
+      "concepts": [
+        "main"
+      ],
+      "locator": "#main",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "page-deliverables-intro",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Orient the visitor to the deliverables page",
+      "semantic_description": "ORBS WEAVER / DELIVERABLES What you receive Explore the customer-specific Website ORB package and its acceptance boundaries. ← Back to home",
+      "concepts": [
+        "page",
+        "deliverables",
+        "intro"
+      ],
+      "locator": "#page-deliverables-intro",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "deliverables-page-eyebrow",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "page-deliverables-intro",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "ORBS WEAVER / DELIVERABLES",
+      "concepts": [
+        "deliverables",
+        "page",
+        "eyebrow"
+      ],
+      "locator": "#deliverables-page-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "deliverables-page-title",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "page-deliverables-intro",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "What you receive",
+      "concepts": [
+        "deliverables",
+        "page",
+        "title"
+      ],
+      "locator": "#deliverables-page-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "deliverables-page-description",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "page-deliverables-intro",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Explore the customer-specific Website ORB package and its acceptance boundaries.",
+      "concepts": [
+        "deliverables",
+        "page",
+        "description"
+      ],
+      "locator": "#deliverables-page-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "deliverables-back-home",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "page-deliverables-intro",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "← Back to home",
+      "concepts": [
+        "deliverables",
+        "back",
+        "home"
+      ],
+      "locator": "#deliverables-back-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "deliverables",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Define the customer package without inventing pricing or delivery commitments",
+      "semantic_description": "04 / THE CUSTOMER PACKAGE Your website's knowledge. Your own Website ORB. The customer package brings the presence, site intelligence, and guidance map together. Your site's scope and approved information define the build. Define your starting point ↗ 01 An autonomous website presence Orbot's body, movement, and responsive sizing, designed to work with your page layout. 02 A customer-specific knowledge package Your approved products, services, policies, and answers, connected to their sources. 03 Semantic and spatial mapping Stable target identities and live element locations for purposeful po",
+      "concepts": [
+        "deliverables"
+      ],
+      "locator": "#deliverables",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "deliverables-eyebrow",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "04 / THE CUSTOMER PACKAGE",
+      "concepts": [
+        "deliverables",
+        "eyebrow"
+      ],
+      "locator": "#deliverables-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "deliverables-title",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Your website's knowledge. Your own Website ORB.",
+      "concepts": [
+        "deliverables",
+        "title"
+      ],
+      "locator": "#deliverables-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "deliverables-intro",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "The customer package brings the presence, site intelligence, and guidance map together. Your site's scope and approved information define the build.",
+      "concepts": [
+        "deliverables",
+        "intro"
+      ],
+      "locator": "#deliverables-intro",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "package-start",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Define your starting point ↗",
+      "concepts": [
+        "package",
+        "start"
+      ],
+      "locator": "#package-start",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/start.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "package-list",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "01 An autonomous website presence Orbot's body, movement, and responsive sizing, designed to work with your page layout. 02 A customer-specific knowledge package Your approved products, services, policies, and answers, connected to their sources. 03 Semantic and spatial mapping Stable target identities and live element locations for purposeful pointer/ping guidance. 04 A verified installation and handoff An agreed deployment package, acceptance evidence, and documented operating boundaries.",
+      "concepts": [
+        "package",
+        "list"
+      ],
+      "locator": "#package-list",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "package-presence",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "01 An autonomous website presence Orbot's body, movement, and responsive sizing, designed to work with your page layout.",
+      "concepts": [
+        "package",
+        "presence"
+      ],
+      "locator": "#package-presence",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "presence-title",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "An autonomous website presence",
+      "concepts": [
+        "presence",
+        "title"
+      ],
+      "locator": "#presence-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "presence-description",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Orbot's body, movement, and responsive sizing, designed to work with your page layout.",
+      "concepts": [
+        "presence",
+        "description"
+      ],
+      "locator": "#presence-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "package-intelligence",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "02 A customer-specific knowledge package Your approved products, services, policies, and answers, connected to their sources.",
+      "concepts": [
+        "package",
+        "intelligence"
+      ],
+      "locator": "#package-intelligence",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "intelligence-title",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "A customer-specific knowledge package",
+      "concepts": [
+        "intelligence",
+        "title"
+      ],
+      "locator": "#intelligence-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "intelligence-description",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Your approved products, services, policies, and answers, connected to their sources.",
+      "concepts": [
+        "intelligence",
+        "description"
+      ],
+      "locator": "#intelligence-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "package-targets",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "03 Semantic and spatial mapping Stable target identities and live element locations for purposeful pointer/ping guidance.",
+      "concepts": [
+        "package",
+        "targets"
+      ],
+      "locator": "#package-targets",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "targets-title",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Semantic and spatial mapping",
+      "concepts": [
+        "targets",
+        "title"
+      ],
+      "locator": "#targets-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "targets-description",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Stable target identities and live element locations for purposeful pointer/ping guidance.",
+      "concepts": [
+        "targets",
+        "description"
+      ],
+      "locator": "#targets-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "package-verification",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "04 A verified installation and handoff An agreed deployment package, acceptance evidence, and documented operating boundaries.",
+      "concepts": [
+        "package",
+        "verification"
+      ],
+      "locator": "#package-verification",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "verification-title",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "A verified installation and handoff",
+      "concepts": [
+        "verification",
+        "title"
+      ],
+      "locator": "#verification-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "verification-description",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "deliverables",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "An agreed deployment package, acceptance evidence, and documented operating boundaries.",
+      "concepts": [
+        "verification",
+        "description"
+      ],
+      "locator": "#verification-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "guidance-status",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "landing",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Choose a mapped destination to begin.",
+      "concepts": [
+        "guidance",
+        "status"
+      ],
+      "locator": "#guidance-status",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-footer",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Provide the mandatory signature and accessible presence controls",
+      "semantic_description": "ORBS Weaver Hide Orbot Reduce movement Back to top ↑ Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "site",
+        "footer"
+      ],
+      "locator": "#site-footer",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-home",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver",
+      "concepts": [
+        "footer",
+        "home"
+      ],
+      "locator": "#footer-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-visibility",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Hide Orbot",
+      "concepts": [
+        "orb",
+        "visibility"
+      ],
+      "locator": "#orb-visibility",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-motion",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Reduce movement",
+      "concepts": [
+        "orb",
+        "motion"
+      ],
+      "locator": "#orb-motion",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-top",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Back to top ↑",
+      "concepts": [
+        "footer",
+        "top"
+      ],
+      "locator": "#footer-top",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "signature",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "site-footer",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "signature"
+      ],
+      "locator": "#signature",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-body",
+      "page_id": "deliverables",
+      "route": "/what-you-receive.html",
+      "section": "landing",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Orbot. Approved voice is not connected in this landing-page preview.",
+      "concepts": [
+        "orb",
+        "body"
+      ],
+      "locator": "#orb-body",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    }
+  ]
+}

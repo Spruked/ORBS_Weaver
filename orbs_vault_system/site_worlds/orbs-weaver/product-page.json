@@ -1,0 +1,1590 @@
+{
+  "schema_version": "1.1",
+  "site_world_version": "pages-2.0",
+  "authority": "orbs_vault_system",
+  "scope": "Public page inventory; not commercial approval or manufacturing evidence",
+  "page": {
+    "id": "product",
+    "source": "product.html",
+    "route": "/product.html",
+    "title": "The Website ORB product",
+    "purpose": "Understand Orb Weaver, Web Weaver, Orbot, and the businesses they serve.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Identify a relevant use case",
+    "commercial_next_step": "Scope and owner approval before future checkout",
+    "source_sha256": "eb023d80caf5e80689f5fb8821255b892b34dc60341ca170100d706790b2068c"
+  },
+  "spatial_policy": {
+    "minimum_diameter": 80,
+    "maximum_diameter": 200,
+    "clearance": 12,
+    "geometry": "Live DOM rectangles; never persisted screen coordinates",
+    "critical_targets": [
+      "audience-title",
+      "process-title",
+      "product-page-title"
+    ],
+    "reduced_motion": "No ambient travel; preserve ordinary navigation and target emphasis"
+  },
+  "presence_zones": [
+    {
+      "id": "hero",
+      "locator": "[data-orb-zone=\"hero\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    },
+    {
+      "id": "product",
+      "locator": "[data-orb-zone=\"product\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    },
+    {
+      "id": "audience",
+      "locator": "[data-orb-zone=\"audience\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    },
+    {
+      "id": "process",
+      "locator": "[data-orb-zone=\"process\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    }
+  ],
+  "targets": [
+    {
+      "id": "skip-content",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "landing",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Skip to content",
+      "concepts": [
+        "skip",
+        "content"
+      ],
+      "locator": "#skip-content",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-header",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Orient visitors and expose all primary landing destinations",
+      "semantic_description": "ORBS Weaver WEBSITES, WOVEN INTELLIGENTLY. The product The experience What you receive Questions Find your starting point ↗",
+      "concepts": [
+        "site",
+        "header"
+      ],
+      "locator": "#site-header",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brand-home",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver home",
+      "concepts": [
+        "brand",
+        "home"
+      ],
+      "locator": "#brand-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "primary-navigation",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-header",
+      "kind": "navigation_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "Primary navigation",
+      "concepts": [
+        "primary",
+        "navigation"
+      ],
+      "locator": "#primary-navigation",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-product",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The product",
+      "concepts": [
+        "nav",
+        "product"
+      ],
+      "locator": "#nav-product",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/product.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-experience",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The experience",
+      "concepts": [
+        "nav",
+        "experience"
+      ],
+      "locator": "#nav-experience",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/experience.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-package",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "What you receive",
+      "concepts": [
+        "nav",
+        "package"
+      ],
+      "locator": "#nav-package",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/what-you-receive.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-questions",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Questions",
+      "concepts": [
+        "nav",
+        "questions"
+      ],
+      "locator": "#nav-questions",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/questions.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "header-start",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Find your starting point ↗",
+      "concepts": [
+        "header",
+        "start"
+      ],
+      "locator": "#header-start",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/start.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "main",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "ORBS WEAVER / PRODUCT The Website ORB product Understand Orb Weaver, Web Weaver, Orbot, and the businesses they serve. ← Back to home 01 / A WEBSITE THAT HELPS CONTENT → CONTEXT → DIRECTION The information is there. Help people reach it. A Website ORB connects what your business knows to what a visitor needs next. Your pages remain a complete, usable website. Orbot adds an active layer of orientation: finding the relevant section, drawing attention to it, and helping the visitor continue. Orb Weaver The intelligence and manufacturing system. Connects site knowledge to a customer-specific Websi",
+      "concepts": [
+        "main"
+      ],
+      "locator": "#main",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "page-product-intro",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Orient the visitor to the product page",
+      "semantic_description": "ORBS WEAVER / PRODUCT The Website ORB product Understand Orb Weaver, Web Weaver, Orbot, and the businesses they serve. ← Back to home",
+      "concepts": [
+        "page",
+        "product",
+        "intro"
+      ],
+      "locator": "#page-product-intro",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "product-page-eyebrow",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "page-product-intro",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "ORBS WEAVER / PRODUCT",
+      "concepts": [
+        "product",
+        "page",
+        "eyebrow"
+      ],
+      "locator": "#product-page-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "product-page-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "page-product-intro",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "The Website ORB product",
+      "concepts": [
+        "product",
+        "page",
+        "title"
+      ],
+      "locator": "#product-page-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "product-page-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "page-product-intro",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Understand Orb Weaver, Web Weaver, Orbot, and the businesses they serve.",
+      "concepts": [
+        "product",
+        "page",
+        "description"
+      ],
+      "locator": "#product-page-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "product-back-home",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "page-product-intro",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "← Back to home",
+      "concepts": [
+        "product",
+        "back",
+        "home"
+      ],
+      "locator": "#product-back-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "product",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Define the product and the distinct role of spatial guidance",
+      "semantic_description": "01 / A WEBSITE THAT HELPS CONTENT → CONTEXT → DIRECTION The information is there. Help people reach it. A Website ORB connects what your business knows to what a visitor needs next. Your pages remain a complete, usable website. Orbot adds an active layer of orientation: finding the relevant section, drawing attention to it, and helping the visitor continue. Orb Weaver The intelligence and manufacturing system. Connects site knowledge to a customer-specific Website ORB. Web Weaver The website construction system. Builds the content, semantic structure, and space the ORB operates within. Orbot T",
+      "concepts": [
+        "product"
+      ],
+      "locator": "#product",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "product-eyebrow",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "01 / A WEBSITE THAT HELPS",
+      "concepts": [
+        "product",
+        "eyebrow"
+      ],
+      "locator": "#product-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "product-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "The information is there. Help people reach it.",
+      "concepts": [
+        "product",
+        "title"
+      ],
+      "locator": "#product-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "product-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "A Website ORB connects what your business knows to what a visitor needs next.",
+      "concepts": [
+        "product",
+        "description"
+      ],
+      "locator": "#product-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "product-detail",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Your pages remain a complete, usable website. Orbot adds an active layer of orientation: finding the relevant section, drawing attention to it, and helping the visitor continue.",
+      "concepts": [
+        "product",
+        "detail"
+      ],
+      "locator": "#product-detail",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "identity-orb-weaver",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content_group",
+      "purpose": "Define Orb Weaver as the intelligence and manufacturing system",
+      "semantic_description": "Orb Weaver The intelligence and manufacturing system. Connects site knowledge to a customer-specific Website ORB.",
+      "concepts": [
+        "identity",
+        "orb",
+        "weaver"
+      ],
+      "locator": "#identity-orb-weaver",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "identity-orb-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Orb Weaver",
+      "concepts": [
+        "identity",
+        "orb",
+        "title"
+      ],
+      "locator": "#identity-orb-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "identity-orb-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "The intelligence and manufacturing system. Connects site knowledge to a customer-specific Website ORB.",
+      "concepts": [
+        "identity",
+        "orb",
+        "description"
+      ],
+      "locator": "#identity-orb-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "identity-web-weaver",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content_group",
+      "purpose": "Define Web Weaver as the website construction system",
+      "semantic_description": "Web Weaver The website construction system. Builds the content, semantic structure, and space the ORB operates within.",
+      "concepts": [
+        "identity",
+        "web",
+        "weaver"
+      ],
+      "locator": "#identity-web-weaver",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "identity-web-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Web Weaver",
+      "concepts": [
+        "identity",
+        "web",
+        "title"
+      ],
+      "locator": "#identity-web-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "identity-web-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "The website construction system. Builds the content, semantic structure, and space the ORB operates within.",
+      "concepts": [
+        "identity",
+        "web",
+        "description"
+      ],
+      "locator": "#identity-web-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "identity-orbot",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content_group",
+      "purpose": "Define Orbot as the autonomous customer-facing presence",
+      "semantic_description": "Orbot The presence your visitors meet. Moves independently and uses pointer and ping to guide them through the site.",
+      "concepts": [
+        "identity",
+        "orbot"
+      ],
+      "locator": "#identity-orbot",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "identity-orbot-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Orbot",
+      "concepts": [
+        "identity",
+        "orbot",
+        "title"
+      ],
+      "locator": "#identity-orbot-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "identity-orbot-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "The presence your visitors meet. Moves independently and uses pointer and ping to guide them through the site.",
+      "concepts": [
+        "identity",
+        "orbot",
+        "description"
+      ],
+      "locator": "#identity-orbot-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "capability-map",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content_group",
+      "purpose": "Explain semantic understanding",
+      "semantic_description": "01 / UNDERSTAND ◇ ◇ ◇ Know the landscape Connect products, services, questions, policies, and next steps through a semantic map of your site.",
+      "concepts": [
+        "capability",
+        "map"
+      ],
+      "locator": "#capability-map",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "map-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Know the landscape",
+      "concepts": [
+        "map",
+        "title"
+      ],
+      "locator": "#map-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "map-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Connect products, services, questions, policies, and next steps through a semantic map of your site.",
+      "concepts": [
+        "map",
+        "description"
+      ],
+      "locator": "#map-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "capability-ping",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content_group",
+      "purpose": "Explain verified live-element guidance",
+      "semantic_description": "02 / POINT Make the next step visible Pointer and ping attach to a live page element. Guidance follows the content as the layout changes.",
+      "concepts": [
+        "capability",
+        "ping"
+      ],
+      "locator": "#capability-ping",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "ping-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Make the next step visible",
+      "concepts": [
+        "ping",
+        "title"
+      ],
+      "locator": "#ping-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "ping-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Pointer and ping attach to a live page element. Guidance follows the content as the layout changes.",
+      "concepts": [
+        "ping",
+        "description"
+      ],
+      "locator": "#ping-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "capability-guide",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content_group",
+      "purpose": "Explain visitor control and useful guidance",
+      "semantic_description": "03 / GUIDE ↗ Keep the visitor moving Help people explore, compare, or find support. The visitor chooses the destination and remains in control.",
+      "concepts": [
+        "capability",
+        "guide"
+      ],
+      "locator": "#capability-guide",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "guide-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Keep the visitor moving",
+      "concepts": [
+        "guide",
+        "title"
+      ],
+      "locator": "#guide-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "guide-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "product",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Help people explore, compare, or find support. The visitor chooses the destination and remains in control.",
+      "concepts": [
+        "guide",
+        "description"
+      ],
+      "locator": "#guide-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "audience",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Identify relevant business use cases",
+      "semantic_description": "03 / BUILT FOR REAL VISITOR NEEDS For businesses with more to explain. Especially useful when the right choice takes a little understanding, and a visitor needs more than a menu. A / Service businesses Help a visitor understand your services, find a relevant offering, and prepare for an inquiry. Plan a service journey ↗ B / Product-led businesses Make product differences easier to explore, with routes toward the right choice and relevant additions. Plan a product journey ↗ C / Knowledge-rich websites Connect visitors to documentation, answers, and supporting evidence without making them search",
+      "concepts": [
+        "audience"
+      ],
+      "locator": "#audience",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "audience-eyebrow",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "03 / BUILT FOR REAL VISITOR NEEDS",
+      "concepts": [
+        "audience",
+        "eyebrow"
+      ],
+      "locator": "#audience-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "audience-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "For businesses with more to explain.",
+      "concepts": [
+        "audience",
+        "title"
+      ],
+      "locator": "#audience-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "audience-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Especially useful when the right choice takes a little understanding, and a visitor needs more than a menu.",
+      "concepts": [
+        "audience",
+        "description"
+      ],
+      "locator": "#audience-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "audience-services",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "content_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "A / Service businesses Help a visitor understand your services, find a relevant offering, and prepare for an inquiry. Plan a service journey ↗",
+      "concepts": [
+        "audience",
+        "services"
+      ],
+      "locator": "#audience-services",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "services-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Service businesses",
+      "concepts": [
+        "services",
+        "title"
+      ],
+      "locator": "#services-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "services-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Help a visitor understand your services, find a relevant offering, and prepare for an inquiry.",
+      "concepts": [
+        "services",
+        "description"
+      ],
+      "locator": "#services-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "services-path",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Plan a service journey ↗",
+      "concepts": [
+        "services",
+        "path"
+      ],
+      "locator": "#services-path",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "guidance_destination": "start-title",
+      "state_dependencies": []
+    },
+    {
+      "id": "audience-commerce",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "content_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "B / Product-led businesses Make product differences easier to explore, with routes toward the right choice and relevant additions. Plan a product journey ↗",
+      "concepts": [
+        "audience",
+        "commerce"
+      ],
+      "locator": "#audience-commerce",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "commerce-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Product-led businesses",
+      "concepts": [
+        "commerce",
+        "title"
+      ],
+      "locator": "#commerce-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "commerce-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Make product differences easier to explore, with routes toward the right choice and relevant additions.",
+      "concepts": [
+        "commerce",
+        "description"
+      ],
+      "locator": "#commerce-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "commerce-path",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Plan a product journey ↗",
+      "concepts": [
+        "commerce",
+        "path"
+      ],
+      "locator": "#commerce-path",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "guidance_destination": "start-title",
+      "state_dependencies": []
+    },
+    {
+      "id": "audience-knowledge",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "content_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "C / Knowledge-rich websites Connect visitors to documentation, answers, and supporting evidence without making them search alone. Plan a learning journey ↗",
+      "concepts": [
+        "audience",
+        "knowledge"
+      ],
+      "locator": "#audience-knowledge",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "knowledge-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Knowledge-rich websites",
+      "concepts": [
+        "knowledge",
+        "title"
+      ],
+      "locator": "#knowledge-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "knowledge-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Connect visitors to documentation, answers, and supporting evidence without making them search alone.",
+      "concepts": [
+        "knowledge",
+        "description"
+      ],
+      "locator": "#knowledge-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "knowledge-path",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "audience",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Plan a learning journey ↗",
+      "concepts": [
+        "knowledge",
+        "path"
+      ],
+      "locator": "#knowledge-path",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "guidance_destination": "start-title",
+      "state_dependencies": []
+    },
+    {
+      "id": "process",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Explain the intended customer build and verification journey",
+      "semantic_description": "05 / HOW IT COMES TOGETHER Built from your website. Grounded in your business. 01 — DISCOVER Understand the site Define the audience, page purpose, content, and visitor journeys. 02 — CONNECT Map the intelligence Connect approved facts to concepts, page elements, and useful next steps. 03 — VERIFY Prove the experience Check the guidance, layout, and intended outcomes before acceptance.",
+      "concepts": [
+        "process"
+      ],
+      "locator": "#process",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "process-eyebrow",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "05 / HOW IT COMES TOGETHER",
+      "concepts": [
+        "process",
+        "eyebrow"
+      ],
+      "locator": "#process-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "process-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Built from your website. Grounded in your business.",
+      "concepts": [
+        "process",
+        "title"
+      ],
+      "locator": "#process-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "process-steps",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "01 — DISCOVER Understand the site Define the audience, page purpose, content, and visitor journeys. 02 — CONNECT Map the intelligence Connect approved facts to concepts, page elements, and useful next steps. 03 — VERIFY Prove the experience Check the guidance, layout, and intended outcomes before acceptance.",
+      "concepts": [
+        "process",
+        "steps"
+      ],
+      "locator": "#process-steps",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "step-understand",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "01 — DISCOVER Understand the site Define the audience, page purpose, content, and visitor journeys.",
+      "concepts": [
+        "step",
+        "understand"
+      ],
+      "locator": "#step-understand",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "discover-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Understand the site",
+      "concepts": [
+        "discover",
+        "title"
+      ],
+      "locator": "#discover-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "discover-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Define the audience, page purpose, content, and visitor journeys.",
+      "concepts": [
+        "discover",
+        "description"
+      ],
+      "locator": "#discover-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "step-connect",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "02 — CONNECT Map the intelligence Connect approved facts to concepts, page elements, and useful next steps.",
+      "concepts": [
+        "step",
+        "connect"
+      ],
+      "locator": "#step-connect",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "connect-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Map the intelligence",
+      "concepts": [
+        "connect",
+        "title"
+      ],
+      "locator": "#connect-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "connect-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Connect approved facts to concepts, page elements, and useful next steps.",
+      "concepts": [
+        "connect",
+        "description"
+      ],
+      "locator": "#connect-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "step-prove",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "03 — VERIFY Prove the experience Check the guidance, layout, and intended outcomes before acceptance.",
+      "concepts": [
+        "step",
+        "prove"
+      ],
+      "locator": "#step-prove",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "prove-title",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Prove the experience",
+      "concepts": [
+        "prove",
+        "title"
+      ],
+      "locator": "#prove-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "prove-description",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "process",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Check the guidance, layout, and intended outcomes before acceptance.",
+      "concepts": [
+        "prove",
+        "description"
+      ],
+      "locator": "#prove-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "guidance-status",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "landing",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Choose a mapped destination to begin.",
+      "concepts": [
+        "guidance",
+        "status"
+      ],
+      "locator": "#guidance-status",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-footer",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Provide the mandatory signature and accessible presence controls",
+      "semantic_description": "ORBS Weaver Hide Orbot Reduce movement Back to top ↑ Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "site",
+        "footer"
+      ],
+      "locator": "#site-footer",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-home",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver",
+      "concepts": [
+        "footer",
+        "home"
+      ],
+      "locator": "#footer-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-visibility",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Hide Orbot",
+      "concepts": [
+        "orb",
+        "visibility"
+      ],
+      "locator": "#orb-visibility",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-motion",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Reduce movement",
+      "concepts": [
+        "orb",
+        "motion"
+      ],
+      "locator": "#orb-motion",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-top",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Back to top ↑",
+      "concepts": [
+        "footer",
+        "top"
+      ],
+      "locator": "#footer-top",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "signature",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "site-footer",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "signature"
+      ],
+      "locator": "#signature",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-body",
+      "page_id": "product",
+      "route": "/product.html",
+      "section": "landing",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Orbot. Approved voice is not connected in this landing-page preview.",
+      "concepts": [
+        "orb",
+        "body"
+      ],
+      "locator": "#orb-body",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    }
+  ]
+}

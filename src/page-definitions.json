@@ -1,0 +1,56 @@
+[
+  {
+    "id": "home",
+    "source": "index.html",
+    "route": "/",
+    "title": "Your website, with an active guide",
+    "purpose": "An active website experience, explained through Orbot, the Website ORB.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Choose an appropriate destination"
+  },
+  {
+    "id": "product",
+    "source": "product.html",
+    "route": "/product.html",
+    "title": "The Website ORB product",
+    "purpose": "Understand Orb Weaver, Web Weaver, Orbot, and the businesses they serve.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Identify a relevant use case"
+  },
+  {
+    "id": "experience",
+    "source": "experience.html",
+    "route": "/experience.html",
+    "title": "Experience Orbot",
+    "purpose": "Try live pointer and ping guidance through real website destinations.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Reach and verify an actual page destination"
+  },
+  {
+    "id": "deliverables",
+    "source": "what-you-receive.html",
+    "route": "/what-you-receive.html",
+    "title": "What you receive",
+    "purpose": "Explore the customer-specific Website ORB package and its acceptance boundaries.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Understand the proposed customer package"
+  },
+  {
+    "id": "questions",
+    "source": "questions.html",
+    "route": "/questions.html",
+    "title": "Questions about your Website ORB",
+    "purpose": "Get clear answers about Orbot, visitor control, knowledge, privacy, and availability.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Reveal an answer to a specific product question"
+  },
+  {
+    "id": "start",
+    "source": "start.html",
+    "route": "/start.html",
+    "title": "Find your starting point",
+    "purpose": "Prepare a local planning brief for your Website ORB experience.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Prepare a local starting brief"
+  }
+]

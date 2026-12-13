@@ -1,0 +1,792 @@
+{
+  "schema_version": "1.1",
+  "site_world_version": "pages-2.0",
+  "authority": "orbs_vault_system",
+  "scope": "Public page inventory; not commercial approval or manufacturing evidence",
+  "page": {
+    "id": "start",
+    "source": "start.html",
+    "route": "/start.html",
+    "title": "Find your starting point",
+    "purpose": "Prepare a local planning brief for your Website ORB experience.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Prepare a local starting brief",
+    "commercial_next_step": "Scope and owner approval before future checkout",
+    "source_sha256": "994441271d362e55f2ce3a56f412757da56061c0e0aa1d78cc0cc5750a1f554e"
+  },
+  "spatial_policy": {
+    "minimum_diameter": 80,
+    "maximum_diameter": 200,
+    "clearance": 12,
+    "geometry": "Live DOM rectangles; never persisted screen coordinates",
+    "critical_targets": [
+      "start-title",
+      "brief-create",
+      "start-page-title"
+    ],
+    "reduced_motion": "No ambient travel; preserve ordinary navigation and target emphasis"
+  },
+  "presence_zones": [
+    {
+      "id": "hero",
+      "locator": "[data-orb-zone=\"hero\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    },
+    {
+      "id": "start",
+      "locator": "[data-orb-zone=\"start\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    }
+  ],
+  "targets": [
+    {
+      "id": "skip-content",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "landing",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Skip to content",
+      "concepts": [
+        "skip",
+        "content"
+      ],
+      "locator": "#skip-content",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-header",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Orient visitors and expose all primary landing destinations",
+      "semantic_description": "ORBS Weaver WEBSITES, WOVEN INTELLIGENTLY. The product The experience What you receive Questions Find your starting point ↗",
+      "concepts": [
+        "site",
+        "header"
+      ],
+      "locator": "#site-header",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brand-home",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver home",
+      "concepts": [
+        "brand",
+        "home"
+      ],
+      "locator": "#brand-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "primary-navigation",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-header",
+      "kind": "navigation_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "Primary navigation",
+      "concepts": [
+        "primary",
+        "navigation"
+      ],
+      "locator": "#primary-navigation",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-product",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The product",
+      "concepts": [
+        "nav",
+        "product"
+      ],
+      "locator": "#nav-product",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/product.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-experience",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The experience",
+      "concepts": [
+        "nav",
+        "experience"
+      ],
+      "locator": "#nav-experience",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/experience.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-package",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "What you receive",
+      "concepts": [
+        "nav",
+        "package"
+      ],
+      "locator": "#nav-package",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/what-you-receive.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-questions",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Questions",
+      "concepts": [
+        "nav",
+        "questions"
+      ],
+      "locator": "#nav-questions",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/questions.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "header-start",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Find your starting point ↗",
+      "concepts": [
+        "header",
+        "start"
+      ],
+      "locator": "#header-start",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/start.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "main",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "ORBS WEAVER / START Find your starting point Prepare a local planning brief for your Website ORB experience. ← Back to home 07 / YOUR NEXT STEP What should visitors find on your website? Start with their goal. Get a simple planning brief for the kind of experience your business needs. My website is primarily about Services and inquiries Products and purchasing decisions Knowledge and support Prepare my starting brief ↗ Local planning only. No account, submission, or payment. Your starting brief is ready. Download your brief ↓ Choose a mapped destination to begin.",
+      "concepts": [
+        "main"
+      ],
+      "locator": "#main",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "page-start-intro",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Orient the visitor to the start page",
+      "semantic_description": "ORBS WEAVER / START Find your starting point Prepare a local planning brief for your Website ORB experience. ← Back to home",
+      "concepts": [
+        "page",
+        "start",
+        "intro"
+      ],
+      "locator": "#page-start-intro",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "start-page-eyebrow",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "page-start-intro",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "ORBS WEAVER / START",
+      "concepts": [
+        "start",
+        "page",
+        "eyebrow"
+      ],
+      "locator": "#start-page-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "start-page-title",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "page-start-intro",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Find your starting point",
+      "concepts": [
+        "start",
+        "page",
+        "title"
+      ],
+      "locator": "#start-page-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "start-page-description",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "page-start-intro",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Prepare a local planning brief for your Website ORB experience.",
+      "concepts": [
+        "start",
+        "page",
+        "description"
+      ],
+      "locator": "#start-page-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "start-back-home",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "page-start-intro",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "← Back to home",
+      "concepts": [
+        "start",
+        "back",
+        "home"
+      ],
+      "locator": "#start-back-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "start",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Prepare a local Website ORB planning brief",
+      "semantic_description": "07 / YOUR NEXT STEP What should visitors find on your website? Start with their goal. Get a simple planning brief for the kind of experience your business needs. My website is primarily about Services and inquiries Products and purchasing decisions Knowledge and support Prepare my starting brief ↗ Local planning only. No account, submission, or payment. Your starting brief is ready. Download your brief ↓",
+      "concepts": [
+        "start"
+      ],
+      "locator": "#start",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "start-eyebrow",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "07 / YOUR NEXT STEP",
+      "concepts": [
+        "start",
+        "eyebrow"
+      ],
+      "locator": "#start-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "start-title",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "What should visitors find on your website?",
+      "concepts": [
+        "start",
+        "title"
+      ],
+      "locator": "#start-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "start-description",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Start with their goal. Get a simple planning brief for the kind of experience your business needs.",
+      "concepts": [
+        "start",
+        "description"
+      ],
+      "locator": "#start-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brief-form",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "form",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "My website is primarily about Services and inquiries Products and purchasing decisions Knowledge and support Prepare my starting brief ↗ Local planning only. No account, submission, or payment.",
+      "concepts": [
+        "brief",
+        "form"
+      ],
+      "locator": "#brief-form",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brief-label",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "label",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "My website is primarily about",
+      "concepts": [
+        "brief",
+        "label"
+      ],
+      "locator": "#brief-label",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-type",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "input",
+      "purpose": "Select the visitor's business context",
+      "semantic_description": "Services and inquiries Products and purchasing decisions Knowledge and support",
+      "concepts": [
+        "site",
+        "type"
+      ],
+      "locator": "#site-type",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brief-create",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Prepare my starting brief ↗",
+      "concepts": [
+        "brief",
+        "create"
+      ],
+      "locator": "#brief-create",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brief-privacy",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Local planning only. No account, submission, or payment.",
+      "concepts": [
+        "brief",
+        "privacy"
+      ],
+      "locator": "#brief-privacy",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brief-result",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Your starting brief is ready. Download your brief ↓",
+      "concepts": [
+        "brief",
+        "result"
+      ],
+      "locator": "#brief-result",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brief-result-title",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Your starting brief is ready.",
+      "concepts": [
+        "brief",
+        "result",
+        "title"
+      ],
+      "locator": "#brief-result-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brief-recommendation",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "brief recommendation",
+      "concepts": [
+        "brief",
+        "recommendation"
+      ],
+      "locator": "#brief-recommendation",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brief-download",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "start",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Download your brief ↓",
+      "concepts": [
+        "brief",
+        "download"
+      ],
+      "locator": "#brief-download",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "guidance-status",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "landing",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Choose a mapped destination to begin.",
+      "concepts": [
+        "guidance",
+        "status"
+      ],
+      "locator": "#guidance-status",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-footer",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Provide the mandatory signature and accessible presence controls",
+      "semantic_description": "ORBS Weaver Hide Orbot Reduce movement Back to top ↑ Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "site",
+        "footer"
+      ],
+      "locator": "#site-footer",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-home",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver",
+      "concepts": [
+        "footer",
+        "home"
+      ],
+      "locator": "#footer-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-visibility",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Hide Orbot",
+      "concepts": [
+        "orb",
+        "visibility"
+      ],
+      "locator": "#orb-visibility",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-motion",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Reduce movement",
+      "concepts": [
+        "orb",
+        "motion"
+      ],
+      "locator": "#orb-motion",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-top",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Back to top ↑",
+      "concepts": [
+        "footer",
+        "top"
+      ],
+      "locator": "#footer-top",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "signature",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "site-footer",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "signature"
+      ],
+      "locator": "#signature",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-body",
+      "page_id": "start",
+      "route": "/start.html",
+      "section": "landing",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Orbot. Approved voice is not connected in this landing-page preview.",
+      "concepts": [
+        "orb",
+        "body"
+      ],
+      "locator": "#orb-body",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    }
+  ]
+}

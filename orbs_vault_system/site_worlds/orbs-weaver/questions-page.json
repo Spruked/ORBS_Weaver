@@ -1,0 +1,854 @@
+{
+  "schema_version": "1.1",
+  "site_world_version": "pages-2.0",
+  "authority": "orbs_vault_system",
+  "scope": "Public page inventory; not commercial approval or manufacturing evidence",
+  "page": {
+    "id": "questions",
+    "source": "questions.html",
+    "route": "/questions.html",
+    "title": "Questions about your Website ORB",
+    "purpose": "Get clear answers about Orbot, visitor control, knowledge, privacy, and availability.",
+    "objective": "Help the visitor understand this page and reach a relevant verified next step",
+    "intended_outcome": "Reveal an answer to a specific product question",
+    "commercial_next_step": "Scope and owner approval before future checkout",
+    "source_sha256": "676b35a78ae4a859b4a052859ef33202dabf40ed7e9cd73a7e0d585ab2cb23f5"
+  },
+  "spatial_policy": {
+    "minimum_diameter": 80,
+    "maximum_diameter": 200,
+    "clearance": 12,
+    "geometry": "Live DOM rectangles; never persisted screen coordinates",
+    "critical_targets": [
+      "questions-page-title"
+    ],
+    "reduced_motion": "No ambient travel; preserve ordinary navigation and target emphasis"
+  },
+  "presence_zones": [
+    {
+      "id": "hero",
+      "locator": "[data-orb-zone=\"hero\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    },
+    {
+      "id": "questions",
+      "locator": "[data-orb-zone=\"questions\"]",
+      "purpose": "Layout space for autonomous presence and visitor-control clearance"
+    }
+  ],
+  "targets": [
+    {
+      "id": "skip-content",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "landing",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Skip to content",
+      "concepts": [
+        "skip",
+        "content"
+      ],
+      "locator": "#skip-content",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-header",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Orient visitors and expose all primary landing destinations",
+      "semantic_description": "ORBS Weaver WEBSITES, WOVEN INTELLIGENTLY. The product The experience What you receive Questions Find your starting point ↗",
+      "concepts": [
+        "site",
+        "header"
+      ],
+      "locator": "#site-header",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "brand-home",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver home",
+      "concepts": [
+        "brand",
+        "home"
+      ],
+      "locator": "#brand-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "primary-navigation",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-header",
+      "kind": "navigation_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "Primary navigation",
+      "concepts": [
+        "primary",
+        "navigation"
+      ],
+      "locator": "#primary-navigation",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-product",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The product",
+      "concepts": [
+        "nav",
+        "product"
+      ],
+      "locator": "#nav-product",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/product.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-experience",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "The experience",
+      "concepts": [
+        "nav",
+        "experience"
+      ],
+      "locator": "#nav-experience",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/experience.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-package",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "What you receive",
+      "concepts": [
+        "nav",
+        "package"
+      ],
+      "locator": "#nav-package",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/what-you-receive.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "nav-questions",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Questions",
+      "concepts": [
+        "nav",
+        "questions"
+      ],
+      "locator": "#nav-questions",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/questions.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "header-start",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-header",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Find your starting point ↗",
+      "concepts": [
+        "header",
+        "start"
+      ],
+      "locator": "#header-start",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/start.html",
+      "state_dependencies": []
+    },
+    {
+      "id": "main",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "ORBS WEAVER / QUESTIONS Questions about your Website ORB Get clear answers about Orbot, visitor control, knowledge, privacy, and availability. ← Back to home 06 / A LITTLE MORE CLARITY Good questions. Clear answers. Is Orbot a chatbot? + Orbot is an autonomous Website ORB. His body is the interface, approved voice is the communication channel, and movement, pointer, and ping guide visitors through real content. There is no chat window or text conversation panel. Can visitors use the website without Orbot? + Yes. Navigation, content, and controls remain usable independently. Visitors can hide O",
+      "concepts": [
+        "main"
+      ],
+      "locator": "#main",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "page-questions-intro",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Orient the visitor to the questions page",
+      "semantic_description": "ORBS WEAVER / QUESTIONS Questions about your Website ORB Get clear answers about Orbot, visitor control, knowledge, privacy, and availability. ← Back to home",
+      "concepts": [
+        "page",
+        "questions",
+        "intro"
+      ],
+      "locator": "#page-questions-intro",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "questions-page-eyebrow",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "page-questions-intro",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "ORBS WEAVER / QUESTIONS",
+      "concepts": [
+        "questions",
+        "page",
+        "eyebrow"
+      ],
+      "locator": "#questions-page-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "questions-page-title",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "page-questions-intro",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Questions about your Website ORB",
+      "concepts": [
+        "questions",
+        "page",
+        "title"
+      ],
+      "locator": "#questions-page-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "questions-page-description",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "page-questions-intro",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Get clear answers about Orbot, visitor control, knowledge, privacy, and availability.",
+      "concepts": [
+        "questions",
+        "page",
+        "description"
+      ],
+      "locator": "#questions-page-description",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "questions-back-home",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "page-questions-intro",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "← Back to home",
+      "concepts": [
+        "questions",
+        "back",
+        "home"
+      ],
+      "locator": "#questions-back-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "questions",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "landing",
+      "kind": "section",
+      "purpose": "Answer common product and scope questions",
+      "semantic_description": "06 / A LITTLE MORE CLARITY Good questions. Clear answers. Is Orbot a chatbot? + Orbot is an autonomous Website ORB. His body is the interface, approved voice is the communication channel, and movement, pointer, and ping guide visitors through real content. There is no chat window or text conversation panel. Can visitors use the website without Orbot? + Yes. Navigation, content, and controls remain usable independently. Visitors can hide Orbot, and reduced-motion preferences are respected. Where do the product answers come from? + From approved, customer-specific site knowledge. Prices, policie",
+      "concepts": [
+        "questions"
+      ],
+      "locator": "#questions",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "questions-eyebrow",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "06 / A LITTLE MORE CLARITY",
+      "concepts": [
+        "questions",
+        "eyebrow"
+      ],
+      "locator": "#questions-eyebrow",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "questions-title",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "heading",
+      "purpose": "Orient visitors to this topic",
+      "semantic_description": "Good questions. Clear answers.",
+      "concepts": [
+        "questions",
+        "title"
+      ],
+      "locator": "#questions-title",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "faq-identity",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "disclosure_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "Is Orbot a chatbot? + Orbot is an autonomous Website ORB. His body is the interface, approved voice is the communication channel, and movement, pointer, and ping guide visitors through real content. There is no chat window or text conversation panel.",
+      "concepts": [
+        "faq",
+        "identity"
+      ],
+      "locator": "#faq-identity",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "faq-identity-question",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "disclosure",
+      "purpose": "Reveal or collapse the associated answer",
+      "semantic_description": "Is Orbot a chatbot? +",
+      "concepts": [
+        "faq",
+        "identity",
+        "question"
+      ],
+      "locator": "#faq-identity-question",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": [
+        "faq-identity"
+      ]
+    },
+    {
+      "id": "faq-identity-answer",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Orbot is an autonomous Website ORB. His body is the interface, approved voice is the communication channel, and movement, pointer, and ping guide visitors through real content. There is no chat window or text conversation panel.",
+      "concepts": [
+        "faq",
+        "identity",
+        "answer"
+      ],
+      "locator": "#faq-identity-answer",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": [
+        "faq-identity"
+      ]
+    },
+    {
+      "id": "faq-website",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "disclosure_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "Can visitors use the website without Orbot? + Yes. Navigation, content, and controls remain usable independently. Visitors can hide Orbot, and reduced-motion preferences are respected.",
+      "concepts": [
+        "faq",
+        "website"
+      ],
+      "locator": "#faq-website",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "faq-website-question",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "disclosure",
+      "purpose": "Reveal or collapse the associated answer",
+      "semantic_description": "Can visitors use the website without Orbot? +",
+      "concepts": [
+        "faq",
+        "website",
+        "question"
+      ],
+      "locator": "#faq-website-question",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": [
+        "faq-website"
+      ]
+    },
+    {
+      "id": "faq-website-answer",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Yes. Navigation, content, and controls remain usable independently. Visitors can hide Orbot, and reduced-motion preferences are respected.",
+      "concepts": [
+        "faq",
+        "website",
+        "answer"
+      ],
+      "locator": "#faq-website-answer",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": [
+        "faq-website"
+      ]
+    },
+    {
+      "id": "faq-truth",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "disclosure_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "Where do the product answers come from? + From approved, customer-specific site knowledge. Prices, policies, and commitments need an authoritative source. Visitor conversations do not rewrite business truth.",
+      "concepts": [
+        "faq",
+        "truth"
+      ],
+      "locator": "#faq-truth",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "faq-truth-question",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "disclosure",
+      "purpose": "Reveal or collapse the associated answer",
+      "semantic_description": "Where do the product answers come from? +",
+      "concepts": [
+        "faq",
+        "truth",
+        "question"
+      ],
+      "locator": "#faq-truth-question",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": [
+        "faq-truth"
+      ]
+    },
+    {
+      "id": "faq-truth-answer",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "From approved, customer-specific site knowledge. Prices, policies, and commitments need an authoritative source. Visitor conversations do not rewrite business truth.",
+      "concepts": [
+        "faq",
+        "truth",
+        "answer"
+      ],
+      "locator": "#faq-truth-answer",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": [
+        "faq-truth"
+      ]
+    },
+    {
+      "id": "faq-purchase",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "disclosure_group",
+      "purpose": "Organize the associated page content",
+      "semantic_description": "Can I buy or install it from this page? + Not yet. This reference landing page demonstrates presence and guidance. You can prepare a starting brief below; it stays on your device. Pricing, checkout, voice connection, and installation are later increments.",
+      "concepts": [
+        "faq",
+        "purchase"
+      ],
+      "locator": "#faq-purchase",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "faq-purchase-question",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "disclosure",
+      "purpose": "Reveal or collapse the associated answer",
+      "semantic_description": "Can I buy or install it from this page? +",
+      "concepts": [
+        "faq",
+        "purchase",
+        "question"
+      ],
+      "locator": "#faq-purchase-question",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": [
+        "faq-purchase"
+      ]
+    },
+    {
+      "id": "faq-purchase-answer",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "questions",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Not yet. This reference landing page demonstrates presence and guidance. You can prepare a starting brief below; it stays on your device. Pricing, checkout, voice connection, and installation are later increments.",
+      "concepts": [
+        "faq",
+        "purchase",
+        "answer"
+      ],
+      "locator": "#faq-purchase-answer",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": [
+        "faq-purchase"
+      ]
+    },
+    {
+      "id": "guidance-status",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "landing",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Choose a mapped destination to begin.",
+      "concepts": [
+        "guidance",
+        "status"
+      ],
+      "locator": "#guidance-status",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "site-footer",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "landing",
+      "kind": "landmark",
+      "purpose": "Provide the mandatory signature and accessible presence controls",
+      "semantic_description": "ORBS Weaver Hide Orbot Reduce movement Back to top ↑ Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "site",
+        "footer"
+      ],
+      "locator": "#site-footer",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-home",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "ORBS Weaver",
+      "concepts": [
+        "footer",
+        "home"
+      ],
+      "locator": "#footer-home",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination_route": "/",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-visibility",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Hide Orbot",
+      "concepts": [
+        "orb",
+        "visibility"
+      ],
+      "locator": "#orb-visibility",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-motion",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-footer",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Reduce movement",
+      "concepts": [
+        "orb",
+        "motion"
+      ],
+      "locator": "#orb-motion",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "footer-top",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-footer",
+      "kind": "navigation",
+      "purpose": "Navigate to the named page destination",
+      "semantic_description": "Back to top ↑",
+      "concepts": [
+        "footer",
+        "top"
+      ],
+      "locator": "#footer-top",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "destination": "main",
+      "state_dependencies": []
+    },
+    {
+      "id": "signature",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "site-footer",
+      "kind": "content",
+      "purpose": "Explain the mapped topic",
+      "semantic_description": "Built with the Power of Web Weaver A product of Pro Prime Series AI LLC © 2026 Pro Prime Series AI LLC. All rights reserved.",
+      "concepts": [
+        "signature"
+      ],
+      "locator": "#signature",
+      "allowed_actions": [
+        "point"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    },
+    {
+      "id": "orb-body",
+      "page_id": "questions",
+      "route": "/questions.html",
+      "section": "landing",
+      "kind": "control",
+      "purpose": "Invoke this visitor-controlled action",
+      "semantic_description": "Orbot. Approved voice is not connected in this landing-page preview.",
+      "concepts": [
+        "orb",
+        "body"
+      ],
+      "locator": "#orb-body",
+      "allowed_actions": [
+        "point",
+        "focus"
+      ],
+      "inventory_status": "inventoried",
+      "runtime_readiness": "requires_live_verification",
+      "state_dependencies": []
+    }
+  ]
+}
